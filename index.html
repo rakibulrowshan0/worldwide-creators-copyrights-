@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREATOR//RIGHTS — Art, Copyright & AI</title>
+<meta name="description" content="A digital knowledge platform for creators navigating copyright, authorship, licensing, AI and the global creative economy.">
+<style>
+:root{
+  --bg:#0a0b0d; --panel:#111317; --panel2:#171a20; --text:#f4f2ec;
+  --muted:#9ca3af; --line:#2b3038; --accent:#d7ff3f; --warm:#ff6b4a;
+  --max:1220px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(var(--max),92vw);margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(10,11,13,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:900;letter-spacing:-.04em;font-size:1.1rem}
+.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:24px;color:#c8cbd1;font-size:.88rem}
+.navlinks a:hover{color:var(--accent)}
+.hero{min-height:calc(100vh - 72px);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:70px 0}
+.kicker{color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(4rem,9vw,8.5rem);line-height:.84;letter-spacing:-.075em;margin:18px 0 28px;max-width:900px}
+.hero p{font-size:1.15rem;color:#b7bbc3;max-width:680px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);padding:13px 18px;border-radius:999px;display:inline-block;font-weight:750}
+.btn.primary{background:var(--accent);color:#0a0b0d;border-color:var(--accent)}
+.btn:hover{transform:translateY(-1px)}
+.orbit{aspect-ratio:1;border:1px solid var(--line);border-radius:50%;position:relative;background:radial-gradient(circle at center,#1a1d22 0 17%,transparent 17.5%),repeating-radial-gradient(circle,#20242b 0 1px,transparent 1px 75px)}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #353b44;border-radius:50%;inset:14%;transform:rotate(28deg)}
+.orbit:after{inset:28%;transform:rotate(-40deg)}
+.core{position:absolute;inset:42%;border-radius:50%;background:var(--accent);box-shadow:0 0 60px #d7ff3f55}
+.dot{position:absolute;width:11px;height:11px;background:var(--warm);border-radius:50%;top:15%;right:22%}
+section{padding:110px 0;border-top:1px solid var(--line)}
+.sectionhead{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:45px}
+h2{font-size:clamp(2.4rem,5vw,5rem);letter-spacing:-.06em;line-height:.95;margin:0}
+.lead{max-width:540px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);padding:26px;min-height:220px;transition:.2s}
+.card:hover{background:var(--panel2);transform:translateY(-3px)}
+.num{color:var(--accent);font-weight:900;font-size:.8rem}
+.card h3{font-size:1.35rem;margin:22px 0 8px}
+.card p{color:var(--muted);margin:0}
+.matrix{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.matrix div{background:var(--panel);padding:20px;min-height:130px}
+.matrix strong{display:block;margin-bottom:8px}
+.matrix small{color:var(--muted)}
+.timeline{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.step{padding:18px;background:var(--panel);border-top:3px solid var(--accent)}
+.step b{font-size:1.4rem}
+.step p{color:var(--muted);font-size:.9rem}
+.ai{background:linear-gradient(135deg,#15191d,#0d0e11);position:relative;overflow:hidden}
+.ai:after{content:"AI";position:absolute;right:-20px;bottom:-60px;font-size:16rem;font-weight:1000;color:#ffffff04}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{border:1px solid var(--line);padding:16px;background:var(--panel);color:#c9cdd3}
+.check span{color:var(--accent);margin-right:8px}
+.quote{font-size:clamp(2rem,4vw,4rem);line-height:1.02;letter-spacing:-.05em;max-width:1000px}
+footer{padding:70px 0;color:#777d87;border-top:1px solid var(--line)}
+footer strong{color:var(--text)}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;padding:60px 0}
+ .orbit{max-width:500px}
+ .navlinks{display:none}
+ .grid,.matrix{grid-template-columns:1fr}
+ .timeline{grid-template-columns:1fr 1fr}
+ .checklist{grid-template-columns:1fr}
+ .sectionhead{display:block}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="container navin">
+  <a class="logo" href="#top">CREATOR<span>//</span>RIGHTS</a>
+  <div class="navlinks">
+   <a href="#map">Rights Map</a><a href="#media">Media</a><a href="#ai">AI</a><a href="#money">Monetize</a><a href="#protect">Protect</a>
+  </div>
+ </div>
+</nav>
+
+<main id="top">
+<section class="hero container" style="border-top:0">
+ <div>
+  <div class="kicker">Global Creative Rights · 2026 →</div>
+  <h1>OWN<br>WHAT<br>YOU CREATE.</h1>
+  <p>A visual knowledge platform for writers, artists, photographers, musicians, performers, filmmakers and hybrid creators navigating copyright, licensing, digital distribution and artificial intelligence.</p>
+  <div class="cta">
+   <a class="btn primary" href="#map">Explore the Rights Map ↓</a>
+   <a class="btn" href="#protect">Creator Protection</a>
+  </div>
+ </div>
+ <div class="orbit" aria-label="Creative rights ecosystem">
+  <div class="core"></div><div class="dot"></div>
+ </div>
+</section>
+
+<section id="map">
+ <div class="container">
+  <div class="sectionhead"><h2>THE<br>RIGHTS MAP</h2><p class="lead">One artwork can contain multiple layers of intellectual property and related rights. Understand the layers before you sell, publish, license or upload.</p></div>
+  <div class="grid">
+   <article class="card"><span class="num">01 / AUTHORSHIP</span><h3>Literature</h3><p>Novels, poetry, essays, scripts, research, journalism, translations and adaptations.</p></article>
+   <article class="card"><span class="num">02 / VISUAL</span><h3>Photography & Painting</h3><p>Original photographs, illustrations, paintings, digital art, sculpture and visual compositions.</p></article>
+   <article class="card"><span class="num">03 / SOUND</span><h3>Music</h3><p>Lyrics, compositions, arrangements, performances, sound recordings, publishing and synchronization.</p></article>
+   <article class="card"><span class="num">04 / BODY</span><h3>Dance & Acting</h3><p>Choreography, recorded performances, performer rights, contracts and audiovisual exploitation.</p></article>
+   <article class="card"><span class="num">05 / SCREEN</span><h3>Film</h3><p>Screenplay, direction, cinematography, editing, music, performances, production and distribution.</p></article>
+   <article class="card"><span class="num">06 / HYBRID</span><h3>Cross-Art Work</h3><p>Research + image + sound + film + code + AI + interactive media can form a complex rights stack.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="media">
+ <div class="container">
+  <div class="sectionhead"><h2>ONE WORK.<br>MANY RIGHTS.</h2><p class="lead">Think in components. Ownership of one element does not automatically transfer ownership of every other element.</p></div>
+  <div class="matrix">
+   <div><strong>TEXT</strong><small>Literary copyright · translation · adaptation · publication</small></div>
+   <div><strong>IMAGE</strong><small>Photography · illustration · visual artwork · reproduction</small></div>
+   <div><strong>MUSIC</strong><small>Lyrics · composition · recording · performance · sync</small></div>
+   <div><strong>PERFORMANCE</strong><small>Actor / performer rights · recording · broadcast</small></div>
+   <div><strong>FILM</strong><small>Audiovisual work · producer / author arrangements</small></div>
+   <div><strong>SOFTWARE</strong><small>Code · interactive systems · databases</small></div>
+   <div><strong>DATA</strong><small>Original databases and selection/arrangement issues</small></div>
+   <div><strong>BRAND</strong><small>Name · logo · trademark strategy · reputation</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="ai" class="ai">
+ <div class="container">
+  <div class="sectionhead"><h2>HUMAN<br>× AI</h2><p class="lead">The central question is shifting from “Can a machine make it?” to “What human contribution exists, who owns the inputs, and what rights attach to the result?”</p></div>
+  <div class="grid">
+   <article class="card"><span class="num">AI / 01</span><h3>Authorship</h3><p>Pure machine output can face copyright uncertainty; substantial human creative contribution can matter greatly under national law.</p></article>
+   <article class="card"><span class="num">AI / 02</span><h3>Training Data</h3><p>Scraping, copying, licensing, exceptions, consent and remuneration are major legal and policy questions.</p></article>
+   <article class="card"><span class="num">AI / 03</span><h3>Synthetic Identity</h3><p>Voice cloning, digital likeness, deepfakes and synthetic performers raise rights beyond copyright alone.</p></article>
+   <article class="card"><span class="num">AI / 04</span><h3>Provenance</h3><p>Preserve prompts, source files, model/tool records, edits, drafts and human decisions to document your creative process.</p></article>
+   <article class="card"><span class="num">AI / 05</span><h3>Style & Imitation</h3><p>Copyright does not generally protect a style as such, but particular outputs may implicate copyright, trademark, unfair competition or personality rights.</p></article>
+   <article class="card"><span class="num">AI / 06</span><h3>Contracts</h3><p>Client and platform terms may allocate ownership, warranties, indemnities, training permissions and commercial risk.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="money">
+ <div class="container">
+  <div class="sectionhead"><h2>DON'T JUST<br>SELL ART.<br>LICENSE IT.</h2><p class="lead">The commercial unit is often not the object. It is a permission: where, how, for how long, on what media, in which territory and for what price.</p></div>
+  <div class="timeline">
+   <div class="step"><b>01</b><p>Create</p></div>
+   <div class="step"><b>02</b><p>Document</p></div>
+   <div class="step"><b>03</b><p>Own</p></div>
+   <div class="step"><b>04</b><p>License</p></div>
+   <div class="step"><b>05</b><p>Collect</p></div>
+   <div class="step"><b>06</b><p>Archive</p></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+   <article class="card"><h3>Literature</h3><p>Book · translation · audiobook · adaptation · serialization rights.</p></article>
+   <article class="card"><h3>Photography</h3><p>Editorial · commercial · fine-art print · archive · exhibition licensing.</p></article>
+   <article class="card"><h3>Music</h3><p>Streaming · performance · mechanical · publishing · synchronization.</p></article>
+   <article class="card"><h3>Film</h3><p>Theatrical · television · streaming · educational · festival · territory licensing.</p></article>
+   <article class="card"><h3>Digital Art</h3><p>Direct sale · limited editions · commissions · licensing · interactive experiences.</p></article>
+   <article class="card"><h3>Archive</h3><p>Research access · image licensing · documentary licensing · institutional partnerships.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="protect">
+ <div class="container">
+  <div class="sectionhead"><h2>THE CREATOR<br>PROTOCOL</h2><p class="lead">A practical baseline for protecting creative work in a digital environment. Adapt it to your jurisdiction and contracts.</p></div>
+  <div class="checklist">
+   <div class="check"><span>01</span>Keep original files and source materials.</div>
+   <div class="check"><span>02</span>Preserve dated drafts, metadata and production records.</div>
+   <div class="check"><span>03</span>Identify every contributor and rights holder.</div>
+   <div class="check"><span>04</span>Use written contracts for commissioned work.</div>
+   <div class="check"><span>05</span>Define territory, duration, media and permitted uses.</div>
+   <div class="check"><span>06</span>Separate assignment from a limited license.</div>
+   <div class="check"><span>07</span>Record credits, rights-management information and releases.</div>
+   <div class="check"><span>08</span>Track where your work is published and licensed.</div>
+   <div class="check"><span>09</span>Review platform terms before uploading valuable work.</div>
+   <div class="check"><span>10</span>For AI work, document human contribution and tool terms.</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="quote">“The future creator is not only an artist. The creator is an author, rights holder, licensor, archivist and cultural entrepreneur.”</div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="sectionhead"><h2>GLOBAL<br>FRAMEWORK</h2><p class="lead">The platform should teach the relationship between international treaties, national laws, contracts and platform rules.</p></div>
+  <div class="grid">
+   <article class="card"><span class="num">BERNE</span><h3>Automatic protection</h3><p>International baseline for literary and artistic works and authors' rights.</p></article>
+   <article class="card"><span class="num">WCT</span><h3>Digital environment</h3><p>WIPO's Copyright Treaty addresses digital uses, communication to the public, technological measures and rights-management information.</p></article>
+   <article class="card"><span class="num">WPPT</span><h3>Related rights</h3><p>Performers and producers of phonograms occupy distinct positions in the rights ecosystem.</p></article>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <strong>CREATOR//RIGHTS</strong> — A concept prototype for a global creative-rights knowledge platform.
+  <br><br>
+  Educational information only. Copyright and AI law vary by jurisdiction and change rapidly; obtain qualified legal advice for a specific dispute, contract, registration or commercial transaction.
+ </div>
+</footer>
+</body>
+</html>
